@@ -1,4 +1,4 @@
-# Java-FullStack-Journey
+
 # Java Full Stack Development Journey
 
 My journey towards becoming a Java Full Stack Developer.
