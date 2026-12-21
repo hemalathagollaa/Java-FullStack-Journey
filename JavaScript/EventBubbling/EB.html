@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<div id="parent" style="padding:30px; background:lightblue;">
+    Parent
+
+    <div id="child" style="padding:30px; background:lightgreen;">
+        Child
+
+        <button id="btn">Click Me</button>
+    </div>
+</div>
+
+<script>
+document.getElementById("parent").addEventListener("click", function() {
+    console.log("Parent clicked");
+});
+
+document.getElementById("child").addEventListener("click", function() {
+    console.log("Child clicked");
+});
+
+document.getElementById("btn").addEventListener("click", function() {
+    console.log("Button clicked");
+});
+</script>
+
+</body>
+</html>
