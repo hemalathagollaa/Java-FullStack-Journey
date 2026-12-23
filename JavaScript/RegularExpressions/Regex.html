@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Email and Password Validation</title>
+    <link rel="stylesheet" href="Regex.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Registration Form</h2>
+
+        <label>Email</label>
+
+        <input type="text" id="email" placeholder="Enter your email">
+
+        <div id="emailRequirements" style="display:none">
+            <p id="emailMsg"></p>
+        </div>
+
+        <label>Password</label>
+
+        <input type="password" id="password" placeholder="Enter your password">
+
+        <div class="conditions" id="passwordRequirements" style="display:none">
+
+            <p id="min">✗ Minimum 8 characters</p>
+
+            <p id="max">✗ Maximum 12 characters</p>
+
+            <p id="lower">✗ At least one lowercase letter</p>
+
+            <p id="upper">✗ At least one uppercase letter</p>
+
+            <p id="special">✗ At least one special character</p>
+
+        </div>
+
+        <button id="submit">Register</button>
+
+        <p id="result"></p>
+
+    </div>
+
+    <script src="Regex.js"></script>
+
+</body>
+</html>
